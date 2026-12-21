@@ -43,8 +43,8 @@ modules:
         only-arches:
           - aarch64
         url: 
-          https://github.com/Losses/rune/releases/download/v2.0.0-alpha.28/Rune-v2.0.0-alpha.28-linux-aarch64.zip
-        sha256: 39a508a0432863d2b5e84c71c3a4e1bd36ac4701e45d7826d4b7e5b46a5c6ba9
+          https://github.com/Losses/rune/releases/download/v2.0.0-alpha.29/Rune-v2.0.0-alpha.29-linux-aarch64.zip
+        sha256: d5deb87b40a38d9572a5a8770121cecee0a916921a665593960c60714c5a9571
         strip-components: 0
         x-checker-data:
         #  type: json
@@ -61,8 +61,8 @@ modules:
         only-arches:
           - x86_64
         url: 
-          https://github.com/Losses/rune/releases/download/v2.0.0-alpha.28/Rune-v2.0.0-alpha.28-linux-amd64.zip
-        sha256: 75c3df9e2a554ae48afd0db6f3d538b403350875eac905cd0f52607dd140caa9
+          https://github.com/Losses/rune/releases/download/v2.0.0-alpha.29/Rune-v2.0.0-alpha.29-linux-amd64.zip
+        sha256: eb9e9661debad99efda0ee534a70025660e597d5ddbff6e87f752f7512584af0
         strip-components: 0
         x-checker-data:
         #  type: json
